@@ -1,5 +1,3 @@
-## Hi there 👋
-
 <!--
 **BlueAutumnX5/BlueAutumnX5** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -26,21 +24,21 @@ hardware, and creative engineering.
 I enjoy building things, breaking them, understanding why they broke,
 and occasionally making them work better than before.
 
-### 🛠️ What I'm Working With
+### What I'm Working With
 
 - **Languages:** Rust, Python, C++, HTML
 - **Operating Systems:** Linux (CachyOS KDE), Windows 11 22H2 and Windows XP SP3
 - **Interests:** Game development, systems programming, Linux,
   hardware experimentation, and reverse engineering.
 
-### 🚀 Projects
+### Projects
 
 - **Arcane-Dome:** A Rust-based 2D arena platform shooter.
 - **Game Modding:** Experimental gameplay, physics, and graphics improvements and Reverse Engineering.
 - **Linux Experiments:** Kernel configuration, hardware/software tuning,
   and system-level projects.
 
-### 🎯 Interests
+### Interests
 
 - Classic automobiles and mechanical engineering
 - Computer hardware and operating systems
@@ -49,7 +47,7 @@ and occasionally making them work better than before.
 - BeamNG
 - Duckburg Rolepays for some reason
 
-### 📊 GitHub Statistics
+### 📊 GitHub Statistics 📊
 
 ![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=BlueAutumnX5&layout=compact&theme=tokyonight)
 
