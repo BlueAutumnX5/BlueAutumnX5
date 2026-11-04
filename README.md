@@ -45,7 +45,7 @@ and occasionally making them work better than before.
 - Retro computing
 - Open-source software
 - BeamNG
-- Duckburg Rolepays for some reason
+- Duckburg Roleplays for some reason
 
 ### 📊 GitHub Statistics 📊
 
