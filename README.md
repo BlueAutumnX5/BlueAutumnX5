@@ -51,9 +51,9 @@ and occasionally making them work better than before.
 
 ### 📊 GitHub Statistics
 
-![GitHub Stats](https://github-stats-extended.vercel.app/api?username=BlueAutumnX5&show_icons=true&theme=tokyonight)
-
 ![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=BlueAutumnX5&layout=compact&theme=tokyonight)
+
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=BlueAutumnX5&show_icons=true&theme=tokyonight)
 
 ---
 
