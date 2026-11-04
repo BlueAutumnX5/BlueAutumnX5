@@ -54,5 +54,3 @@ and occasionally making them work better than before.
 ![GitHub Stats](https://github-stats-extended.vercel.app/api?username=BlueAutumnX5&show_icons=true&theme=tokyonight)
 
 ---
-
-*.*
