@@ -35,9 +35,9 @@ and occasionally making them work better than before.
 
 - **Tiramisu Garage:** My All-in-one Rust program to diagnose/update my CachyOS laptop and my rooted phone.
 - **Arcane Dome:** A Rust-based 2D arena platform shooter.
-- **City Racing: RE:** A reverse-engineered overhaul of a 2008 freeware racing game, featuring Rust-powered driving dynamics, tweaked physics, better traffic, racer, and police AI, and a custom World Editor using the leftover world edit code as a base.
+- **City Racing: RE:** A reverse-engineered overhaul of a 2008 freeware racing game, featuring Rust-powered driving dynamics, tweaked physics, improved traffic and opponent-racer AI, enhanced police AI, and a custom World Editor built on the game's leftover world-editing code.
 - **Linux Experiments:** Kernel configuration, hardware/software tuning, and system-level projects.
-- **ES2D Crate Engine Modifications** : An [Engine Simulator 2D](https://github.com/Engine-Simulator/engine-sim-community-edition) project of badly editing Archangel Motors' Crate Engines template from [AngeTheGreat's Engine Simulator Discord Server](https://discord.com/invite/gW4SEz2R7V).
+- **ES2D Crate Engine Modifications** : An [Engine Simulator 2D](https://github.com/Engine-Simulator/engine-sim-community-edition) project involving some rather questionable modifications to Archangel Motors' Crate Engines template, originally shared through [AngeTheGreat's Engine Simulator Discord Server](https://discord.com/invite/gW4SEz2R7V).
 
 ### Interests
 
