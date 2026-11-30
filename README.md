@@ -27,7 +27,7 @@ and occasionally making them work better than before.
 ### What I'm Working With
 
 - **Languages:** Rust, Python, C++, HTML
-- **Operating Systems:** Linux (CachyOS KDE), Windows 11 22H2 and Windows XP SP3
+- **Operating Systems:** Linux (CachyOS KDE), Windows 11 23H2 and Windows XP SP3
 - **Interests:** Game development, systems programming, Linux,
   hardware experimentation, and reverse engineering.
 
