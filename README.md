@@ -50,8 +50,8 @@ and occasionally making them work better than before.
 
 ### 📊 GitHub Statistics 📊
 
-![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=BlueAutumnX5&layout=compact&theme=tokyonight)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=BlueAutumnX5&show_icons=true&include_all_commits=true&theme=algolia)](https://github-stats-extended.vercel.app/api?username=BlueAutumnX5&show_icons=true&include_all_commits=true&theme=algolia)
 
-![GitHub Stats](https://github-stats-extended.vercel.app/api?username=BlueAutumnX5&show_icons=true&theme=tokyonight)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=BlueAutumnX5&layout=pie&langs_count=10&theme=algolia)](https://github-stats-extended.vercel.app/api/top-langs?username=BlueAutumnX5&layout=pie&langs_count=10&theme=algolia)
 
 ---
